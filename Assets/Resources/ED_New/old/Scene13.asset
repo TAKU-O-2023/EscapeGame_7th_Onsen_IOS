@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43ff1ef6cfb084222999b8baf4dff747, type: 3}
+  m_Name: Scene13
+  m_EditorClassIdentifier: 
+  cuts:
+  - speaker: "\u4E3B\u4EBA\u516C"
+    sentence: "\u982D\u306E\u4E2D\u304C\u3001\u4E0D\u601D\u8B70\u306A\u304F\u3089\u3044\u3001\n\u9759\u304B\u3067\u2026\u2026\u6F84\u3093\u3067\u3044\u308B\n\n\u2026\u3042\u308C\u306F\u5922\u3060\u3063\u305F\u306E\u304B"
+    speakerEn: Protagonist
+    sentenceEn: "My mind feels strangely calm\u2026 and clear.\n\n\u2026Was that
+      all a dream?"
+    background: {fileID: 21300000, guid: 8c5c4f315bc85437896b806ed5c3279e, type: 3}
+    characterSprite: {fileID: 0}
+    textPosition: {x: -510, y: 140}
+    panelPosition: {x: 0, y: 0}
+    panelColor: {r: 1, g: 1, b: 1, a: 0.39215687}
+    delayBeforeNext: 0
+    waitForClick: 1
+    hasChoices: 0
+    choices: []
+  sceneAnimation: {fileID: 0}
+  isFinalScene: 0
+  playBGM: 0
+  bgmClip: {fileID: 0}

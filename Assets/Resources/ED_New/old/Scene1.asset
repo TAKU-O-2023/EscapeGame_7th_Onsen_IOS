@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43ff1ef6cfb084222999b8baf4dff747, type: 3}
+  m_Name: Scene1
+  m_EditorClassIdentifier: 
+  cuts:
+  - speaker: "\u4E3B\u4EBA\u516C"
+    sentence: "\u6700\u7D42\u5730\u306B\u3001\u305F\u3069\u308A\u7740\u3044\u305F\n\u3042\u306E\u4E8C\u4EBA\u2026\u9854\u306F\u898B\u3048\u306A\u3044\u3001\n\u3067\u3082\u308F\u304B\u308B\u2500\u2500\u5927\u5207\u306A\u4EBA\u305F\u3061\u3060"
+    speakerEn: Protagonist
+    sentenceEn: "I feel like I\u2019ve finally reached the end. I can\u2019t see
+      their faces\u2026But I know\u2014they\u2019re the ones I hold dear."
+    background: {fileID: 21300000, guid: 170cb97885d004208858da472aedb867, type: 3}
+    characterSprite: {fileID: 0}
+    textPosition: {x: -510, y: 140}
+    panelPosition: {x: 0, y: 0}
+    panelColor: {r: 1, g: 1, b: 1, a: 0.39215687}
+    delayBeforeNext: 0
+    waitForClick: 1
+    hasChoices: 0
+    choices: []
+  sceneAnimation: {fileID: 0}
+  isFinalScene: 0
+  playBGM: 0
+  bgmClip: {fileID: 0}

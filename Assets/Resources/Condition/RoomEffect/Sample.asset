@@ -1,0 +1,23 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d10437eb55e46475581b8fa6eaeaa9d1, type: 3}
+  m_Name: Sample
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectAssets.RoomEnterEffect
+  roomID: 0
+  changeBgm: 0
+  bgmIndex: 0
+  useParticles: 0
+  particleIndexes: 
+  useAnimator1: 0
+  animator1StateName: 
+  useAnimator2: 0
+  animator2StateName: 

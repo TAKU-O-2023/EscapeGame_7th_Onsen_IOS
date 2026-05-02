@@ -1,0 +1,106 @@
+﻿using UnityEngine;
+using UnityEngine.SceneManagement;
+
+/// <summary>
+/// ゲーム全体を管理
+/// </summary>
+public class GameManagerDammy : MonoBehaviour
+{
+    /// <summary>
+    /// ステージ全体管理
+    /// </summary>
+    //public Stage.StageManager StageManagerInstance;
+    /// <summary>
+    /// セーブデータの管理
+    /// </summary>
+    public Save.SaveManager SaveManagerInstance;
+	/// <summary>
+	/// csv読み込み管理
+	/// </summary>
+	private Csv.HintMasterReader _hintMasterReaderInstance;
+	/// <summary>
+	/// 外部からアクセスできるようにする
+	/// </summary>
+	private static GameManagerDammy _main;
+	/// <summary>
+	/// ルームのUI
+	/// </summary>
+	//[SerializeField] private UI.Room.RoomUI _roomUI = null;
+	void Awake()
+	{
+		//自信を格納し外部からアクセスできるようにする
+		_main = this;
+		//セーブクラス初期化
+		SaveManagerInstance = new Save.SaveManager();
+
+		//csvを読み込み
+		_hintMasterReaderInstance = new Csv.HintMasterReader("HintMaster");
+
+		//ロード
+		var isFirst = SaveManagerInstance.LoadOrInitializeReturnInitialize();
+		//初回何かしら処理を分けるならisFirstを参照
+
+		/*
+		//ステージ初期化
+		//StageManagerInstance.Init(this);
+		//UIの初期化
+		_roomUI.Init(StageManagerInstance, SaveManagerInstance, _hintMasterReaderInstance);
+
+		//ルーム入室時のイベント登録
+		StageManagerInstance.OnEnterRoom += (int roomID) => 
+		{
+			//現状のルームを設定
+			SaveManagerInstance.SaveDataInstance.SetNowRoom(roomID);
+		};
+
+		//ルームでアイテムを選択した
+		_roomUI.OnSelectedItem += () =>
+		{
+			//今いるルームを更新
+			StageManagerInstance.UpdateNowRoom();
+		};
+		
+		//ルームに入室
+		StageManagerInstance.EnterRoom(SaveManagerInstance.SaveDataInstance.GetNowRoom());
+		*/
+	}
+
+	void Update()
+	{
+		//クリックをした時の挙動
+		//何かしら演出中（フェードインアウトとか）で触らせたくないときは呼ばないようにする
+		//StageManagerInstance.StageClickCheck();
+	}
+
+	/// <summary>
+	/// 外部からGameManagerをアクセスする際に使う
+	/// </summary>
+	/// <returns></returns>
+	public static GameManagerDammy GetInstance()
+	{
+		return _main;
+	}
+
+	/// <summary>
+	/// ホームキーを押したときアプリ終了時などはfalseを取得
+	/// </summary>
+	/// <param name="focus"></param>
+	private void OnApplicationFocus(bool focus)
+	{
+		if(!focus)
+		{
+			//進行保存
+			//Saveはゲームクリア時など任意のタイミングでも行う
+			//SaveManagerInstance.Save();
+		}
+	}
+
+    public void HomeButton()
+    {
+        //進行保存
+        SaveManagerInstance.Save();
+        //Saveはゲームクリア時など任意のタイミングでも行う
+        SceneManager.LoadScene("Title");
+        SoundManager.GetInstance().Play(SoundManager.SOUND_TYPE.Small);
+    }
+}

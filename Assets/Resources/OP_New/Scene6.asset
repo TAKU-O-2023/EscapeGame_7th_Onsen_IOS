@@ -1,0 +1,32 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5be8a12b60490474594bf0dfe430683a, type: 3}
+  m_Name: Scene6
+  m_EditorClassIdentifier: 
+  lines:
+  - speaker: 
+    sentence: "\u300C\u7DBA\u9E97\u306A\u5EFA\u7269...\u56DB\u5B63\u306E\u6E29\u6CC9\uFF1F\u300D\n\n\u3082\u3046\u5165\u308B\u3057\u304B\u306A\u3044\u3002"
+    speakerEn: 
+    sentenceEn: "\u201CSuch a beautiful building\u2026 \nThe Four Seasons Hot Spring?\u201D\nThere\u2019s
+      no choice but to go in."
+    background: {fileID: 21300000, guid: 2976ab0e808dd43999a52af5b9db55b9, type: 3}
+    textColor: {r: 0, g: 0, b: 0, a: 1}
+  useFadeEffect: 1
+  useAutoImages: 1
+  autoImages:
+  - {fileID: 21300000, guid: 68837fc587abd485b84f304b1768f794, type: 3}
+  - {fileID: 21300000, guid: 13b58655d54544a44aa38d82fab5f05e, type: 3}
+  autoImageInterval: 1
+  autoFadeDuration: 1
+  useChoices: 0
+  choiceFlag: 0
+  choices: []

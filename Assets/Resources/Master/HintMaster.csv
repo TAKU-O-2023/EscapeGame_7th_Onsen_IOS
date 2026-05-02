@@ -1,0 +1,57 @@
+文言,条件　対象フラグがOFF,ナンバー
+棚の3つの引き出し、<br>その中にある紙をヒントに、<br>椅子の上の箱を開ける|Use the papers inside the three drawers on the shelf as a hint to open the box on the chair,NAZO_11110_Complete,1
+脱衣カゴに入っている、<br>服の高さをヒントに、<br>ロッカーの鍵を開ける|Use the height of the clothes in the basket as a hint to open the locker lock,NAZO_12100_Complete,2
+釘抜きを使って、<br>袋の釘を抜く|Use the nail puller to remove the nails from the bag,USE_WRENCH,3
+ロッカーの左上の棚を開けて、<br>木の板を入手する|Open the upper left locker shelf and obtain a wooden board,GET_WOODPANEL4,4
+ロッカーの各棚をヒントに、<br>脱衣カゴ横の棚上段を開ける|Use the locker shelves as a hint to open the upper shelf next to the basket,NAZO_13200_Complete,5
+温泉への扉に、<br>４つの木の板をはめる|Fit four wooden boards into the hot spring door,NAZO_17010_ItemFlag,6
+案内板に書かれた絵をヒントに、<br>４つの木の板を並べる|Arrange the four wooden boards using the signboard picture as a hint,NAZO_17010_Complete,7
+温泉壁際にある物置をヒントに、<br>内風呂横の箱を開ける|Use the storage by the hot spring wall as a hint to open the box beside the inner bath,NAZO_17230_Complete,8
+内風呂の樽をヒントに、<br>外の岩上鳥居横の箱を開ける|Use the barrel in the inner bath as a hint to open the box next to the torii on the rock,NAZO_1713211_Complete,9
+桜の木を、<br>温泉壁際の屏風絵横にある<br>植物籠にさす|Place the cherry blossom branch into the plant basket beside the folding screen,USE_CherryBlossom,10
+屏風絵の桜をヒントに、<br>外の岩上にある箱を開ける|Use the cherry blossoms on the folding screen as a hint to open the box on the rock outside,NAZO_1713311_Complete,11
+内湯の横、<br>並ぶ樽をヒントに、<br>鳥の巣の扉を開ける|Use the lined barrels beside the inner bath as a hint to open the bird nest door,NAZO_17131_Complete,12
+並ぶ鳥をヒントに、<br>温泉湯口上の箱暖簾を開ける|Use the lined birds as a hint to open the box curtain above the hot spring spout,NAZO_171323_Complete,13
+キャベツをアヒルにあげる|Give the cabbage to the duck,USE_KYABETSU,14
+レンチを使い、<br>水道のボルトを閉める|Use the wrench to tighten the water pipe bolt,USE_WRENCH2,15
+布を使い、<br>洗面台鏡を拭く|Wipe the sink mirror using the cloth,USE_Towel,16
+洗面台鏡に映る提灯をヒントに、<br>湯中の樽を開ける|Use the lantern reflected in the mirror as a hint to open the barrel in the bath,NAZO_1713221_Complete,17
+春メダルを入手して、<br>次のエリアに向かおう|Obtain the Spring Medal and proceed to the next area,AREA1_Complete,18
+温泉から見る花火をヒントに、<br>かき氷屋台の<br>クーラーボックスを開ける|Use the fireworks seen from the hot spring as a hint to open the shaved ice cooler,NAZO_23210_Complete,19
+かき氷屋台のかき氷をヒントに、<br>寿司屋の箱を開ける|Use the shaved ice at the stall as a hint to open the sushi shop box,NAZO_22110_Complete,20
+寿司屋の寿司の数をヒントに、<br>ベンチの上の箱を開ける|Use the number of sushi as a hint to open the box on the bench,NAZO_22210_Complete,21
+紙に書かれた絵をヒントに、<br>人が持つ旗を振る|Use the drawing on the paper as a hint to wave the flag,NAZO_23300_Complete,22
+縦に並ぶ灯篭をヒントに、<br>土に埋まる壺の蓋を開ける|Use the vertically lined lanterns as a hint to open the buried jar lid,NAZO_22310_Complete,23
+スイカ屋に包丁を渡す|Give the knife to the watermelon vendor,USE_HOUTYO,24
+スイカ屋のスイカをヒントに、<br>丸い温泉の蓋を開ける|Use the watermelons as a hint to open the round hot spring lid,NAZO_21110_Complete,25
+丸い温泉から見える<br>花火をヒントに、<br>ベンチ下の箱を開ける|Use the fireworks seen from the round hot spring as a hint to open the box under the bench,NAZO_22220_Complete,26
+スコップを使い、<br>壺を入手する|Use the shovel to obtain the jar,GET_TUBO,27
+紐切りを使い、<br>浮き輪の縛り紐を切る|Use the string cutter to cut the float rope,USE_KAMIKIRI,28
+浮き輪をヒントに、<br>木の丸い吊るしを開ける|Use the float as a hint to open the round wooden hanger,NAZO_21131_Complete,29
+蛸に壺をあげる|Give the jar to the octopus,USE_TUBO,30
+桶の上の蛍灯りをヒントに、<br>蛸の横の箱を開ける|Use the glowing fireflies above the bucket as a hint to open the box beside the octopus,NAZO_212111_Complete,31
+夏メダルを入手して、<br>次のエリアに向かおう|Obtain the Summer Medal and proceed to the next area,AREA2_Complete,32
+飾られた黄白の団子をヒントに、<br>を開ける|Use the decorated yellow and white dumplings as a hint to open the cage,NAZO_33220_Complete,33
+吊された料理器具をヒントに、<br>室内壁沿いの箱を開ける|Use the hanging cooking tools as a hint to open the box along the wall,NAZO_34210_Complete,34
+刈り工具を使い、<br>屋外椅子横の草を刈る|Use the cutting tool to trim the grass beside the outdoor chair,GET_NEKOJYARASHI,35
+草を使い、<br>温泉上の猫をどける|Use the grass to distract the cat on the hot spring,USE_NEKOJYARASHI,36
+カピバラの上に乗る<br>紅葉葉をヒントに、<br>温泉横の風呂敷を開ける|Use the maple leaf on the capybara as a hint to open the cloth bundle,NAZO_33300_Complete,37
+温泉の紅葉葉をヒントに、<br>蒸し物の蓋を開ける|Use the maple leaves in the hot spring as a hint to open the steamer lid,NAZO_32300_Complete,38
+外の竹と、<br>温泉饅頭をヒントに、<br>窯を開ける|Use the bamboo outside and the hot spring bun as a hint to open the kiln,NAZO_32100_Complete,39
+窓のうさぎ絵をヒントに、<br>鍋の蓋を開ける|Use the rabbit picture on the window as a hint to open the pot lid,NAZO_32200_Complete,40
+座布団に座る猫をヒントに、<br>七夕飾り傍の箱を開ける|Use the cat on the cushion as a hint to open the box near the Tanabata decoration,NAZO_31100_Complete,41
+扉に願い札をはめ、<br>料理をヒントに扉を開ける|Place the wish tags on the door and use the food as a hint to open it,NAZO_34100_Complete,42
+秋メダルを入手して、<br>次のエリアに向かおう|Obtain the Autumn Medal and proceed to the next area,AREA3_Complete,43
+温泉中のつららをヒントに、<br>温泉横の箱を開ける|Use the icicles in the hot spring as a hint to open the box,NAZO_41100_Complete,44
+並ぶうさぎをヒントに、<br>サウナの建屋扉を開ける|Use the lined rabbits as a hint to open the sauna building door,NAZO_41201_Complete,45
+温泉の雪だるまをヒントに、<br>温泉中の箱を開ける|Use the snowman in the hot spring as a hint to open the box in the water,NAZO_42120_Complete,46
+建屋内のヒーターをヒントに、<br>外の黒いストーブの火をつける|Use the indoor heater as a hint to light the black stove outside,NAZO_41323_Complete,47
+岩をストーブの上に置く|Place the rock on top of the stove,USE_ROCK,48
+建屋内で掴みを入手する|Obtain the grip inside the building,GET_TSUKAMI,49
+掴みを使い、<br>ストーブ上の熱した岩を入手し、<br>サウナで熱した岩を置く|Use the grip to obtain the heated rock on the stove,USE_TSUKAMI,50
+建屋内で樽を入手する|Obtain the barrel inside the building,GET_TARU,51
+温泉で樽を使い、<br>水を汲む<br>サウナの熱い岩にかける|Use the barrel to pour water on the hot sauna rocks,USE_TARUWATER,52
+サウナにいる<br>人横の絵をヒントに、<br>屋内の扉を開ける|Use the picture beside the sauna person as a hint to open the indoor door,NAZO_4132100_Complete,53
+屋内の絵と、<br>入手した各メダルをヒントに、<br>テーブル上の箱を開ける|Use the indoor pictures and collected medals as a hint to open the box on the table,NAZO_4132101_Complete,54
+暖簾をくぐる|Pass through the noren curtain,GAME_CLEAR,55
+プレイありがとうございます|Thank you for playing,THANKS,56

@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43ff1ef6cfb084222999b8baf4dff747, type: 3}
+  m_Name: Scene7
+  m_EditorClassIdentifier: 
+  cuts:
+  - speaker: "\u4E3B\u4EBA\u516C"
+    sentence: "\u2026\u2026\u884C\u304D\u305F\u3044\u2026\u2026\u3067\u3082\u2026\u2026\n\u307E\u3060\u2026\u2026\u884C\u3051\u306A\u3044\u2026\n\n(\u4E8C\u4EBA\u304B\u3089\u6696\u304B\u3044\u8996\u7DDA\u3092\u611F\u3058\u308B..)"
+    speakerEn: Protagonist
+    sentenceEn: "\u2026I want to go\u2026 but\u2026\nI can\u2019t\u2026 not yet\u2026\n\n(I
+      feel a warm gaze\u2026)"
+    background: {fileID: 21300000, guid: 170cb97885d004208858da472aedb867, type: 3}
+    characterSprite: {fileID: 0}
+    textPosition: {x: -510, y: 140}
+    panelPosition: {x: 0, y: 0}
+    panelColor: {r: 1, g: 1, b: 1, a: 0.39215687}
+    delayBeforeNext: 0
+    waitForClick: 1
+    hasChoices: 0
+    choices: []
+  sceneAnimation: {fileID: 0}
+  isFinalScene: 0
+  playBGM: 0
+  bgmClip: {fileID: 0}

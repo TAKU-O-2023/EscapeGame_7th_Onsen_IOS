@@ -1,0 +1,33 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43ff1ef6cfb084222999b8baf4dff747, type: 3}
+  m_Name: Scene12
+  m_EditorClassIdentifier: 
+  cuts:
+  - speaker: "\u4E3B\u4EBA\u516C"
+    sentence: "\u2026\u81EA\u5206\u306F\u6B7B\u306E\u3046\u3068\u3057\u305F\u3088\u3046\u3060\n\u3067\u3082\u3001\u305D\u308C\u306F\u9593\u9055\u3044\u3060\u3063\u305F\u3068\n\u4ECA\u306F\u306F\u3063\u304D\u308A\u611F\u3058\u308B"
+    speakerEn: Protagonist
+    sentenceEn: "\u2026It seems I tried to end my life. But now, I clearly feel\u2014that
+      it was a mistake."
+    background: {fileID: 21300000, guid: 8c5c4f315bc85437896b806ed5c3279e, type: 3}
+    characterSprite: {fileID: 0}
+    textPosition: {x: -510, y: 140}
+    panelPosition: {x: 0, y: 0}
+    panelColor: {r: 1, g: 1, b: 1, a: 0.39215687}
+    delayBeforeNext: 0
+    waitForClick: 1
+    hasChoices: 0
+    choices: []
+  sceneAnimation: {fileID: 0}
+  isFinalScene: 0
+  playBGM: 0
+  bgmClip: {fileID: 0}

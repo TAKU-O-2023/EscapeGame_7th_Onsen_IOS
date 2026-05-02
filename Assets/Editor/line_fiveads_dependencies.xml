@@ -1,0 +1,9 @@
+<dependencies>
+  <androidPackages>
+    <androidPackage spec="com.linecorp.adsnetwork:fivead:LATEST" />
+  </androidPackages>
+
+  <iosPods>
+    <iosPod name="FiveAd" />
+  </iosPods>
+</dependencies>

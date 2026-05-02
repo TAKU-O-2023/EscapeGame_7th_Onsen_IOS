@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5be8a12b60490474594bf0dfe430683a, type: 3}
+  m_Name: Scene1
+  m_EditorClassIdentifier: 
+  lines:
+  - speaker: 
+    sentence: "\u300C\u4ECA\u65E5\u3082\u75B2\u308C\u305F...\n\u3000\u30D0\u30B9\u3082...\u884C\u3063\u3066\u3057\u307E\u3063\u305F\u304B\u300D"
+    speakerEn: 
+    sentenceEn: "\u201CI\u2019m exhausted today\u2026\nLooks like the bus already
+      left.\u201D"
+    background: {fileID: 21300000, guid: 49488a79671f643ddbcf018bf609b013, type: 3}
+    textColor: {r: 0, g: 0, b: 0, a: 1}
+  useFadeEffect: 0
+  useAutoImages: 1
+  autoImages:
+  - {fileID: 21300000, guid: 103a961ba953b4b84af85927f4d6956d, type: 3}
+  autoImageInterval: 1
+  autoFadeDuration: 1
+  useChoices: 0
+  choiceFlag: 0
+  choices: []

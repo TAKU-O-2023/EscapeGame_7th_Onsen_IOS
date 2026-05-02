@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f1726058803cd47d9bd41c9d9cdfb296, type: 3}
+  m_Name: TARU3_USE_DOUBLE
+  m_EditorClassIdentifier: 
+  FlagKind: 06010000
+  AddNum1: 99
+  StageNum: 0
+  AddSpan: 3
+  SoundKind: 5
+  SoundKind2: 7

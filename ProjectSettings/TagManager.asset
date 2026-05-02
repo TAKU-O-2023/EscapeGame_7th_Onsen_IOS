@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 2
+  tags:
+  - End
+  - 0_0_0_0
+  - Eliminate
+  - 3_1_0_0
+  - 2_2_0_1
+  - 3_2_1_2
+  - 4_0_0_0
+  - 4_1_0_0
+  - 4_1_2_0
+  - 4_1_3_1
+  - 1_0_0_0
+  - 4_1_3_0
+  - 1_0_0_0_2
+  - Gun
+  - Special_Message
+  - Touch
+  - 1_0_0_1
+  - 1_0_0_2
+  - 1_0_0_3
+  - Gun2
+  - Message1
+  - Message2
+  - Message3
+  - Message4
+  - Message5
+  - Message6
+  - Message7
+  - Message8
+  - Message9
+  - Message10
+  - Message11
+  - Message12
+  - Message13
+  - Message14
+  - Message15
+  - Message16
+  - Message17
+  - Message18
+  - Message19
+  - Message20
+  - YORU
+  - Message21
+  - Message22
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0

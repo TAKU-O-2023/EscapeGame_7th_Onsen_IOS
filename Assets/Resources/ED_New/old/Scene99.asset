@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 43ff1ef6cfb084222999b8baf4dff747, type: 3}
+  m_Name: Scene99
+  m_EditorClassIdentifier: 
+  cuts:
+  - speaker: 
+    sentence: 
+    background: {fileID: 21300000, guid: 170cb97885d004208858da472aedb867, type: 3}
+    characterSprite: {fileID: 0}
+    textPosition: {x: -510, y: 140}
+    panelPosition: {x: 0, y: 0}
+    panelColor: {r: 1, g: 1, b: 1, a: 0}
+    delayBeforeNext: 0
+    waitForClick: 1
+    hasChoices: 1
+    choices:
+    - text: "\u4E00\u7DD2\u306B\u884C\u304D\u305F\u3044..."
+      nextScene: {fileID: 11400000, guid: b26b4f0ed1f6b419a896d824987fa04a, type: 2}
+      requireGameClear1: 0
+      requireGameClear2: 0
+    - text: ...
+      nextScene: {fileID: 11400000, guid: e094544db97ab4b67952197b78fd4953, type: 2}
+      requireGameClear1: 0
+      requireGameClear2: 0
+  sceneAnimation: {fileID: 0}
+  isFinalScene: 0

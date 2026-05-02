@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c35abe0f3951e4847b08e1b1fd25c36e, type: 3}
+  m_Name: NazoComplete_22310
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectAssets.ObjectAssetFlagSequence
+  FlagKind: 4b000000
+  hideUIOnStart: 1
+  steps:
+  - delay: 0
+    changeFlag: 1
+    flagValue: 99
+    playSound: 0
+    sound: 7
+    moveStage: 0
+    stageNum: 0
+  - delay: 1
+    changeFlag: 1
+    flagValue: 2
+    playSound: 1
+    sound: 7
+    moveStage: 0
+    stageNum: 0
